@@ -1,0 +1,40 @@
+manifestVersion: 1
+id: ronaldo-scrypted
+name: Scrypted
+tagline: Suas câmeras na Alexa e no Google Home
+category: automation
+version: "intel.1"
+port: 11080
+description: >-
+  Plataforma de integração de câmeras com streaming de baixa latência para
+  Alexa (Echo Show e app), Google Home (Nest Hub, Chromecast, Android TV)
+  e HomeKit.
+
+
+  Pacote preparado para o Intel Core i5-12400 com UHD Graphics 730: usa a
+  imagem oficial com drivers Intel e expõe /dev/dri ao container para
+  decodificação por hardware.
+
+
+  Para usar junto com o Frigate, adicione as câmeras pelo plugin RTSP Camera
+  apontando para o restream do go2rtc (rtsp://<ip>:8554/<camera>). Assim cada
+  câmera continua com uma única conexão e o Frigate não depende do Scrypted.
+  Alexa e Google Home exigem o plugin Scrypted Cloud com login.
+developer: Koushik Dutta
+website: https://www.scrypted.app
+submitter: Ronaldo
+repo: https://github.com/koush/scrypted
+support: https://docs.scrypted.app
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+torOnly: false
+icon: https://raw.githubusercontent.com/RONALDOAMD9/ronaldo-umbrel-apps/main/ronaldo-scrypted/icon.svg
+gallery:
+  - https://raw.githubusercontent.com/RONALDOAMD9/ronaldo-umbrel-apps/main/ronaldo-scrypted/screenshots/1.png
+  - https://raw.githubusercontent.com/RONALDOAMD9/ronaldo-umbrel-apps/main/ronaldo-scrypted/screenshots/2.png
+  - https://raw.githubusercontent.com/RONALDOAMD9/ronaldo-umbrel-apps/main/ronaldo-scrypted/screenshots/3.png
+releaseNotes: >-
+  Pacote inicial com a imagem Intel oficial e acesso à GPU integrada via
+  /dev/dri. A versão identifica o pacote; a imagem segue a tag intel oficial.
