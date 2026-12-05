@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#0B1026"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <!-- ondas de transmissão -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="10" opacity="0.9">
+    <path d="M178 62a52 52 0 0 1 30 30"/>
+    <path d="M180 34a82 82 0 0 1 48 48" opacity="0.6"/>
+  </g>
+  <!-- corpo da câmera -->
+  <rect x="40" y="88" width="148" height="104" rx="26" fill="#FFFFFF"/>
+  <circle cx="114" cy="140" r="38" fill="url(#lens)"/>
+  <circle cx="114" cy="140" r="38" fill="none" stroke="#C7D2FE" stroke-width="6"/>
+  <circle cx="102" cy="127" r="9" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="166" cy="108" r="7" fill="#22C55E"/>
+</svg>

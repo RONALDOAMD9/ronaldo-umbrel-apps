@@ -1,0 +1,23 @@
+version: "3.7"
+services:
+  scrypted:
+    # Variante oficial com drivers Intel (VA-API, QSV e OpenCL) para o
+    # Core i5-12400 com UHD Graphics 730.
+    image: ghcr.io/koush/scrypted:intel
+    restart: unless-stopped
+    # Rede host: necessária para descoberta de câmeras e streaming local
+    # para Alexa e Google Home. Interface web em http://<ip>:11080
+    # (HTTPS em 10443).
+    network_mode: host
+    # GPU Intel integrada: decodificação por hardware e OpenVINO/OpenCL.
+    devices:
+      - /dev/dri:/dev/dri
+    environment:
+      TZ: America/Sao_Paulo
+    volumes:
+      - ${APP_DATA_DIR}/data:/server/volume
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
